@@ -1,0 +1,742 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8811543931355088791
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 011177f65ac143e6b8b7a3a815f39afe
+  Name: Skill Node
+  Cost: 0
+  Icon: {fileID: 0}
+  Bonuses: []
+  CanvasPosition: {x: 843.2, y: 339.2}
+--- !u!114 &-7821589696714936959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 26fb8ce62c6c4e9c8e7bb167a24029cb
+  Name: Skill Node
+  Cost: 0
+  Icon: {fileID: 0}
+  Bonuses: []
+  CanvasPosition: {x: 1179, y: 321}
+--- !u!114 &-6905889244922362450
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: a6b5a4dfe6cf4bd582b1f72214171aba
+  Name: Skill Node
+  Cost: 71
+  Icon: {fileID: 21300000, guid: 91612ce5160bbf7418250705bcfdcad7, type: 3}
+  Bonuses:
+  - StatKind: 3
+    Kind: 2
+    Value: 5
+  CanvasPosition: {x: 838.19995, y: 461.99997}
+--- !u!114 &-6542016866516945396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: ff22cd77e75b4d558cc22836bd8ab75e
+  Name: Aegis Seal
+  Cost: 100
+  Icon: {fileID: 21300000, guid: 29270a615b379d241bb1a557fe497e0b, type: 3}
+  Bonuses:
+  - StatKind: 4
+    Kind: 1
+    Value: 50
+  - StatKind: 4
+    Kind: 2
+    Value: 14
+  CanvasPosition: {x: 1466, y: 890}
+--- !u!114 &-5583562885879303422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: d4cbfd4d0797457193d118ef7ac4a752
+  Name: Soulhook
+  Cost: 30
+  Icon: {fileID: 21300000, guid: ab6654efa8b44d546a600c4eaae8fc26, type: 3}
+  Bonuses:
+  - StatKind: 1
+    Kind: 2
+    Value: 25
+  CanvasPosition: {x: 1164, y: 717}
+--- !u!114 &-5531299059756845213
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: f6443b3eed38411896ce09b9dd32e0ae
+  Name: Skill Node
+  Cost: 50
+  Icon: {fileID: 21300000, guid: 15f024d1fc1c7f64186db9e00b1490e9, type: 3}
+  Bonuses:
+  - StatKind: 1
+    Kind: 1
+    Value: 1
+  - StatKind: 0
+    Kind: 0
+    Value: 0
+  CanvasPosition: {x: 648.39996, y: 263.39996}
+--- !u!114 &-5043764216256501191
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: bc2083e1b2c747d9ad229b7a3fdf702d
+  Name: Skill Node
+  Cost: 0
+  Icon: {fileID: 0}
+  Bonuses: []
+  CanvasPosition: {x: 153.59998, y: 535.2}
+--- !u!114 &-4859631928141644157
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: d55c2875545746a9a489b6b994f4d867
+  Name: Frost Spike
+  Cost: 15
+  Icon: {fileID: 21300000, guid: b522d15a17b39f24f81d1a1801ba2ab1, type: 3}
+  Bonuses:
+  - StatKind: 2
+    Kind: 1
+    Value: 55
+  - StatKind: 3
+    Kind: 1
+    Value: 10
+  CanvasPosition: {x: 236.00021, y: 226.4}
+--- !u!114 &-3753576325434720875
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 4d76c203e66b4f849e2d4458c9260274
+  Name: Skill Node
+  Cost: 22
+  Icon: {fileID: 0}
+  Bonuses: []
+  CanvasPosition: {x: 820.7999, y: 319.40002}
+--- !u!114 &-3632477240910452055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 3764aa7ec74844b09eb7b96c7c41a7b0
+  Name: Decay Touch
+  Cost: 30
+  Icon: {fileID: 21300000, guid: 09274d7871a3f0849b0b3dd73e9b033a, type: 3}
+  Bonuses:
+  - StatKind: 4
+    Kind: 3
+    Value: 1.2
+  - StatKind: 3
+    Kind: 1
+    Value: 16
+  - StatKind: 3
+    Kind: 2
+    Value: 12
+  CanvasPosition: {x: 847.3999, y: 473.8}
+--- !u!114 &-3161103331006000141
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: f8741c4b12b64365b4084b4626214ebd
+  Name: Skill Node
+  Cost: 3
+  Icon: {fileID: 21300000, guid: ed56b359314490241833faaba6a43a73, type: 3}
+  Bonuses:
+  - StatKind: 3
+    Kind: 2
+    Value: 5
+  CanvasPosition: {x: 540.60004, y: 403.40002}
+--- !u!114 &-2858827337950814564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 17879bbf2b7941bdb48c676fdfc4d1d9
+  Name: Mindbind
+  Cost: 15
+  Icon: {fileID: 21300000, guid: 48d24e357288849409be39f58c7ab5ca, type: 3}
+  Bonuses:
+  - StatKind: 2
+    Kind: 1
+    Value: 15
+  - StatKind: 2
+    Kind: 3
+    Value: 1.2
+  CanvasPosition: {x: 848, y: 219}
+--- !u!114 &-1811182384430665405
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: aa55be65140b4591a6125dba1868ee92
+  Name: Renew
+  Cost: 45
+  Icon: {fileID: 21300000, guid: ecc8565ee292f734c86c91c0efcc7181, type: 3}
+  Bonuses:
+  - StatKind: 1
+    Kind: 1
+    Value: 5
+  - StatKind: 1
+    Kind: 2
+    Value: 15
+  CanvasPosition: {x: 551, y: 11}
+--- !u!114 &-1674969012805068962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: e1780c4497c54d9f9488b9c96ddff4ca
+  Name: Skill Node
+  Cost: 0
+  Icon: {fileID: 0}
+  Bonuses: []
+  CanvasPosition: {x: 950.4, y: 192.80002}
+--- !u!114 &-1580437688310705722
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 60a35107bc92493d907c97d28e47fdd3
+  Name: Wardlight
+  Cost: 45
+  Icon: {fileID: 21300000, guid: 15c475d7f11527447aa7bfb66ca9a692, type: 3}
+  Bonuses:
+  - StatKind: 4
+    Kind: 1
+    Value: 15
+  - StatKind: 3
+    Kind: 1
+    Value: 50
+  CanvasPosition: {x: 1461, y: 590}
+--- !u!114 &-840920857661564293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 71551a0e5001406a8ea39ef63ff5587e
+  Name: Phantom Step
+  Cost: 25
+  Icon: {fileID: 21300000, guid: 4d774ab025816ef4dab0310e4667e970, type: 3}
+  Bonuses:
+  - StatKind: 1
+    Kind: 1
+    Value: 15
+  CanvasPosition: {x: 1162, y: 30}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55ebd5d0a68546eaa7ac3ef47138af0a, type: 3}
+  m_Name: SkillTree2
+  m_EditorClassIdentifier: 
+  Nodes:
+  - {fileID: 8306249315233771988}
+  - {fileID: -4859631928141644157}
+  - {fileID: 4629092372604221579}
+  - {fileID: -3632477240910452055}
+  - {fileID: 1461454409842882806}
+  - {fileID: 7753653555030834936}
+  - {fileID: -2858827337950814564}
+  - {fileID: 2391702732995408625}
+  - {fileID: 5769880067457858377}
+  - {fileID: 8423596750782363390}
+  - {fileID: -5583562885879303422}
+  - {fileID: 2068226154154010579}
+  - {fileID: -840920857661564293}
+  - {fileID: -1580437688310705722}
+  - {fileID: 323911748196654344}
+  - {fileID: 7243708217788610199}
+  - {fileID: -1811182384430665405}
+  - {fileID: -6542016866516945396}
+  Edges:
+  - FromId: 21b25504d3514122a75d53e1a0971f16
+    ToId: e1780c4497c54d9f9488b9c96ddff4ca
+  - FromId: 6b37237c66894786a5244d97936cfd57
+    ToId: d55c2875545746a9a489b6b994f4d867
+  - FromId: 6b37237c66894786a5244d97936cfd57
+    ToId: c2fb7c9da9f2448ba925955ca0148456
+  - FromId: 87dcfd9918574fe680bed8b2f6fd5267
+    ToId: e570e65918374020a35894bef3371d19
+  - FromId: 31700fc2bc954eeea20e05d3b24b5bde
+    ToId: 1a60fb41e56d4dbb8646f1eb15b54af1
+  - FromId: 1a60fb41e56d4dbb8646f1eb15b54af1
+    ToId: c2fb7c9da9f2448ba925955ca0148456
+  - FromId: 21858d677fe648958fe2e1a6f717ea93
+    ToId: d4cbfd4d0797457193d118ef7ac4a752
+  - FromId: d55c2875545746a9a489b6b994f4d867
+    ToId: 6c9769e60ca1425aa4fbb4cc9045f862
+  - FromId: 31700fc2bc954eeea20e05d3b24b5bde
+    ToId: 21858d677fe648958fe2e1a6f717ea93
+  - FromId: 6c9769e60ca1425aa4fbb4cc9045f862
+    ToId: 17879bbf2b7941bdb48c676fdfc4d1d9
+  - FromId: e570e65918374020a35894bef3371d19
+    ToId: e44c5f15362a49d4a3830b349ab0a527
+  - FromId: 17879bbf2b7941bdb48c676fdfc4d1d9
+    ToId: e570e65918374020a35894bef3371d19
+  - FromId: 17879bbf2b7941bdb48c676fdfc4d1d9
+    ToId: 71551a0e5001406a8ea39ef63ff5587e
+  - FromId: 71551a0e5001406a8ea39ef63ff5587e
+    ToId: f33446246f234728be060699cf1bda09
+  - FromId: d4cbfd4d0797457193d118ef7ac4a752
+    ToId: 60a35107bc92493d907c97d28e47fdd3
+  - FromId: 87dcfd9918574fe680bed8b2f6fd5267
+    ToId: 60a35107bc92493d907c97d28e47fdd3
+  - FromId: aa55be65140b4591a6125dba1868ee92
+    ToId: 6c9769e60ca1425aa4fbb4cc9045f862
+  - FromId: 21858d677fe648958fe2e1a6f717ea93
+    ToId: 3764aa7ec74844b09eb7b96c7c41a7b0
+  - FromId: c2fb7c9da9f2448ba925955ca0148456
+    ToId: 3764aa7ec74844b09eb7b96c7c41a7b0
+  - FromId: 3764aa7ec74844b09eb7b96c7c41a7b0
+    ToId: 17879bbf2b7941bdb48c676fdfc4d1d9
+  - FromId: d4cbfd4d0797457193d118ef7ac4a752
+    ToId: ff22cd77e75b4d558cc22836bd8ab75e
+--- !u!114 &323911748196654344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: f33446246f234728be060699cf1bda09
+  Name: Sanctify
+  Cost: 50
+  Icon: {fileID: 21300000, guid: ed56b359314490241833faaba6a43a73, type: 3}
+  Bonuses:
+  - StatKind: 1
+    Kind: 2
+    Value: 50
+  CanvasPosition: {x: 1495, y: 24}
+--- !u!114 &1461454409842882806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 87dcfd9918574fe680bed8b2f6fd5267
+  Name: Sleepwhisper
+  Cost: 15
+  Icon: {fileID: 21300000, guid: 118fef8032da3094dbd474d5d6a786b0, type: 3}
+  Bonuses:
+  - StatKind: 3
+    Kind: 1
+    Value: 10
+  CanvasPosition: {x: 1165.2001, y: 463.80005}
+--- !u!114 &2068226154154010579
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 6c9769e60ca1425aa4fbb4cc9045f862
+  Name: Stonecall
+  Cost: 25
+  Icon: {fileID: 21300000, guid: 91612ce5160bbf7418250705bcfdcad7, type: 3}
+  Bonuses:
+  - StatKind: 1
+    Kind: 3
+    Value: 1.1
+  - StatKind: 2
+    Kind: 2
+    Value: 15
+  CanvasPosition: {x: 550, y: 223}
+--- !u!114 &2391702732995408625
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 31700fc2bc954eeea20e05d3b24b5bde
+  Name: Shadowbrand
+  Cost: 35
+  Icon: {fileID: 21300000, guid: 692d697a966f2d34a9e03dfc911fd794, type: 3}
+  Bonuses:
+  - StatKind: 2
+    Kind: 3
+    Value: 1.1
+  - StatKind: 2
+    Kind: 1
+    Value: 15
+  CanvasPosition: {x: 704, y: 956}
+--- !u!114 &2479454960173563796
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: e449a3c765a14a44b2db4468cf9918a9
+  Name: Skill Node
+  Cost: 12
+  Icon: {fileID: 0}
+  Bonuses: []
+  CanvasPosition: {x: 879.7999, y: 470.8}
+--- !u!114 &2571498843246570083
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: d68ba62d9cb140ff878972f27b2ed955
+  Name: Skill Node
+  Cost: 0
+  Icon: {fileID: 0}
+  Bonuses: []
+  CanvasPosition: {x: 358.4, y: 104}
+--- !u!114 &3533436728108878373
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 65f49f269ec34e53ae1e4c776fd9b579
+  Name: Skill Node
+  Cost: 0
+  Icon: {fileID: 21300000, guid: 67f9176a6df9e224d95473df1f07305e, type: 3}
+  Bonuses: []
+  CanvasPosition: {x: 918, y: 648}
+--- !u!114 &4629092372604221579
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: c2fb7c9da9f2448ba925955ca0148456
+  Name: Ember Ring
+  Cost: 22
+  Icon: {fileID: 21300000, guid: 80d82e3c409d47449a3d6155fd9252c0, type: 3}
+  Bonuses:
+  - StatKind: 3
+    Kind: 1
+    Value: 10
+  - StatKind: 3
+    Kind: 2
+    Value: 17
+  CanvasPosition: {x: 557.2001, y: 473.80005}
+--- !u!114 &5769880067457858377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 1a60fb41e56d4dbb8646f1eb15b54af1
+  Name: Hex Coil
+  Cost: 20
+  Icon: {fileID: 21300000, guid: bfb15d89f44b1964fac3f47528bb8904, type: 3}
+  Bonuses:
+  - StatKind: 4
+    Kind: 2
+    Value: 25
+  - StatKind: 4
+    Kind: 1
+    Value: 14
+  CanvasPosition: {x: 557, y: 714}
+--- !u!114 &6099949636975265040
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: ae163a84d32f44f0a4ff1912c53b994d
+  Name: Skill Node
+  Cost: 25
+  Icon: {fileID: 21300000, guid: f4a0546abf539254a94aa5eba54e0ce7, type: 3}
+  Bonuses: []
+  CanvasPosition: {x: 661.39996, y: 135.39996}
+--- !u!114 &6624867824804912708
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 05c77126b2024f1e876e713bbcd66c4a
+  Name: Skill Node
+  Cost: 34
+  Icon: {fileID: 0}
+  Bonuses: []
+  CanvasPosition: {x: 870, y: 212.80002}
+--- !u!114 &7243708217788610199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: e44c5f15362a49d4a3830b349ab0a527
+  Name: Bless
+  Cost: 60
+  Icon: {fileID: 21300000, guid: 67f9176a6df9e224d95473df1f07305e, type: 3}
+  Bonuses:
+  - StatKind: 2
+    Kind: 1
+    Value: 14
+  - StatKind: 2
+    Kind: 2
+    Value: 32
+  CanvasPosition: {x: 1494, y: 224}
+--- !u!114 &7753653555030834936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: e570e65918374020a35894bef3371d19
+  Name: Glimpse
+  Cost: 20
+  Icon: {fileID: 21300000, guid: f4a0546abf539254a94aa5eba54e0ce7, type: 3}
+  Bonuses:
+  - StatKind: 1
+    Kind: 3
+    Value: 1.2
+  CanvasPosition: {x: 1166, y: 220}
+--- !u!114 &8306249315233771988
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: SkillNode
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 6b37237c66894786a5244d97936cfd57
+  Name: Flame Lash
+  Cost: 5
+  Icon: {fileID: 21300000, guid: fb33a1a059ab19e4cad1593d5d7247d1, type: 3}
+  Bonuses:
+  - StatKind: 1
+    Kind: 1
+    Value: 5
+  - StatKind: 2
+    Kind: 2
+    Value: 10
+  CanvasPosition: {x: 234.4, y: 476.4001}
+--- !u!114 &8423596750782363390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28080324d48c4d8383220a48dea1b895, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  <Id>k__BackingField: 21858d677fe648958fe2e1a6f717ea93
+  Name: Dread Mark
+  Cost: 20
+  Icon: {fileID: 21300000, guid: df819fa8b2f291540856a7532a18f602, type: 3}
+  Bonuses:
+  - StatKind: 3
+    Kind: 1
+    Value: 15
+  - StatKind: 3
+    Kind: 2
+    Value: 8
+  CanvasPosition: {x: 855, y: 719}
